@@ -9,8 +9,8 @@ Ninja frogs, shuriken and very long tongues. A party game for up to four players
 **Linux** (64-bit, new and not tried out yet): download the `-linux.tar.gz`, then:
 
 ```
-tar xzf FlippinFrogs-0.31-linux.tar.gz
-./FlippinFrogs-0.31-linux/FlippinFrogs.x86_64
+tar xzf FlippinFrogs-0.32-linux.tar.gz
+./FlippinFrogs-0.32-linux/FlippinFrogs.x86_64
 ```
 
 Windows and Linux players can join each other.
