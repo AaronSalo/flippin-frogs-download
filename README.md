@@ -2,15 +2,15 @@
 
 Ninja frogs, shuriken and very long tongues. A party game for up to four players, in early testing.
 
-**[Download the latest version](https://github.com/AaronSalo/flippin-frogs-download/releases/latest)** (about 250 MB)
+**[Download the latest version](https://github.com/AaronSalo/flippin-frogs-download/releases/latest)** (about 300 MB)
 
 **Windows:** download the `.zip` and unzip the whole folder. Start `FlippinFrogs.exe`. Windows may warn you because the game is not signed: **More info > Run anyway**.
 
 **Linux** (64-bit, new and not tried out yet): download the `-linux.tar.gz`, then:
 
 ```
-tar xzf FlippinFrogs-0.26-linux.tar.gz
-./FlippinFrogs-0.26-linux/FlippinFrogs.x86_64
+tar xzf FlippinFrogs-0.31-linux.tar.gz
+./FlippinFrogs-0.31-linux/FlippinFrogs.x86_64
 ```
 
 Windows and Linux players can join each other.
